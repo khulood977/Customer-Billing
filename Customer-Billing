@@ -3,3 +3,6 @@ reat item 1 to 10
 sum = sum +item
 end for
 print "sum"
+if sum > 100 gives 20% discount
+else
+no discount
