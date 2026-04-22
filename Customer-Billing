@@ -6,3 +6,4 @@ print "sum"
 if sum > 100 gives 20% discount
 else
 no discount
+if sum > 1000 give offer of 20% discount from EMAX
